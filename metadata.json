@@ -1,0 +1,6 @@
+{
+  "name": "The Savour House",
+  "description": "Good Food. Great Moments. A complete modern restaurant website, online ordering system, table reservation platform, and role-based management dashboard by EW Digital Labs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
